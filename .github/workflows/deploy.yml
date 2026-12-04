@@ -56,6 +56,8 @@ jobs:
     env:
       UMBRACO_CLOUD_API_KEY: ${{ secrets.UMBRACO_CLOUD_API_KEY }}
       UMBRACO_CLOUD_PROJECT_ID: ${{ vars.UMBRACO_CLOUD_PROJECT_ID }}
+      # Points the CLI at a non-production API, such as dev-cloud; the CLI's default is https://api.cloud.umbraco.com.
+      UMBRACO_CLOUD_API_URL: ${{ vars.UMBRACO_CLOUD_API_URL }}
     steps:
       - uses: actions/download-artifact@v4
         with:
